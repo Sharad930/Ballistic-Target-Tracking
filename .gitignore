@@ -1,0 +1,14 @@
+# MATLAB generated data and outputs
+*.mat
+*.dat
+*.png
+*.fig
+
+# MATLAB autosave / backup files
+*.asv
+*.m~
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
