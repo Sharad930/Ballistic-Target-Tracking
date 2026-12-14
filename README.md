@@ -1,3 +1,17 @@
+Course Project – AE6106: Bayesian Estimation for Tracking and Navigation
+
+A group project on Ballistic Target Tracking, involving the implementation and comparison of Linear Kalman Filter (LKF), Extended Kalman Filter (EKF), Unscented Kalman Filter (UKF), and Particle Filter (PF).
+
+The project considers nonlinear ballistic dynamics with altitude-dependent atmospheric density, nonlinear drag, and radar measurements. The filters are evaluated based on estimation accuracy, consistency, and computational efficiency.
+
+#Team Members
+Sharad Rajbhar
+Jayakrishnan S
+Melam Yajna Sai Manikanta
+Vinay Kathiriya
+
+
+
 # Ballistic Target Tracking
 
 MATLAB implementation of ballistic-target state estimation using four filtering approaches: Linear Kalman Filter (LKF), Extended Kalman Filter (EKF), Unscented Kalman Filter (UKF), and a Sequential Importance Resampling Particle Filter (SIR-PF) with regularization.
